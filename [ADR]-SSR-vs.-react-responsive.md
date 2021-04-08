@@ -21,7 +21,7 @@ const isServer = typeof window === undefined
 * 이유
 1. 1안은 현재 변경을 하기에는 수정사항이 굉장히 많음
 2. 2안은 server-rendering-responsively가 정상적으로 package 등록도 되어있지 않고, 사용하기 불안함
-3. 3안은 SSR 을 모든 프로젝트에서 적용하고 있어 곤란
+3. 3안은 대부분 이용자가 PC화면을 이용할 것으로 예상. 초기 로딩 데이터가 많아 SSR 이용하는 것이 효율적
 4. nextjs 에서도 명확한 해결책이 따로 없는 시점이고, 렌더링 시점을 살짝 변경하는 것이므로 크게 부담이 없음
 5. 기존의 Data fetching 작업은 정상적으로 이루어지기 때문에 이 과정도 문제 없음
 
