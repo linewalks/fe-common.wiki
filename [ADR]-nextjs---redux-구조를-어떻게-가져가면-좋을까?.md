@@ -5,7 +5,7 @@
 
 ### Context
 * nextjs 에 redux 를 적용하는 과정에서 새로운 폴더 구조를 적용 해야 하는 상황 발생
-* components 로 모아 두었을 때 이름이 겹치는 문제가 자주 발생
+* components 로 모아 두었을 때 이름이 겹치는 문제가 자주 발생 그로 인해 불필요한 prefix, suffix 등이 발생
 * 새로운 feature 추가 시에 container, components 파일을 찾기가 힘듦
 ```
 // Old Structure
