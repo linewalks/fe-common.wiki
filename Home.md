@@ -9,3 +9,12 @@
 
 - [[ADR] useEffect 를 통한 API 호출의 문제](https://github.com/linewalks/fe-common/wiki/%5BADR%5D-useEffect-%EB%A5%BC-%ED%86%B5%ED%95%9C-API-%ED%98%B8%EC%B6%9C%EC%9D%98-%EB%AC%B8%EC%A0%9C)
   - useEffect 를 사용하여 state 변화 감지 후 API 를 호출하는 경우 에러 핸들링 이슈에 대한 논의
+
+- [[ADR] redux action 의 네이밍 룰](https://github.com/linewalks/fe-common/wiki/%5BADR%5D-redux-action-%EC%9D%98-%EB%84%A4%EC%9D%B4%EB%B0%8D-%EB%A3%B0)
+  - store 내부에 공통되는 이름이 발생하는 문제에 대한 논의
+
+- [[ADR] nextjs redux 구조를 어떻게 가져가면 좋을까?](https://github.com/linewalks/fe-common/wiki/%5BADR%5D-nextjs---redux-%EA%B5%AC%EC%A1%B0%EB%A5%BC-%EC%96%B4%EB%96%BB%EA%B2%8C-%EA%B0%80%EC%A0%B8%EA%B0%80%EB%A9%B4-%EC%A2%8B%EC%9D%84%EA%B9%8C%3F)
+  - 보다 효율적으로 feature 개발을 위한 구조 논의
+
+- [[ADR] Component vs. Container](https://github.com/linewalks/fe-common/wiki/%5BADR%5D-Component-vs.-Container)
+  - 애매하게 나눠진 Container 와 Component 의 역할 정의를 위한 논의
