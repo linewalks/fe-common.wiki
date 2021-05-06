@@ -20,3 +20,6 @@
 
 - [[ADR] Component vs. Container](https://github.com/linewalks/fe-common/wiki/%5BADR%5D-Component-vs.-Container)
   - 애매하게 나눠진 Container 와 Component 의 역할 정의를 위한 논의
+
+- [[ADR] className 관련 라이브러리(clsx) 사용 룰](https://github.com/linewalks/fe-common/wiki/%5BADR%5D-className-%EA%B4%80%EB%A0%A8-%EB%9D%BC%EC%9D%B4%EB%B8%8C%EB%9F%AC%EB%A6%AC(clsx)-%EC%82%AC%EC%9A%A9-%EB%A3%B0)
+  - 효울적인 className 관리를 위한 clsx 라이브러리 사용 규칙 논의
