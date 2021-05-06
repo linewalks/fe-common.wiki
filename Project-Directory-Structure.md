@@ -17,7 +17,6 @@ common - 공통으로 사용할 수 있는 요소
     ㄴ__tests__
     ㄴ__mocks__
   ㄴcontainers
-
   ㄴhelpers
   ㄴmodules
 {feature} - 기능별
