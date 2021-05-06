@@ -21,5 +21,5 @@ className={clsx(fontStyle.fs14, fontStyle.fc_grey10)}
  - 점진적으로 적용이 안 된 기존 프로젝트 리팩토링 시행 예정
 
 ## References
-[https://www.npmjs.com/package/clsx](clsx - npm)
-[https://github.com/lukeed/clsx#readme](clsx - repo)
+ - [clsx - npm](https://www.npmjs.com/package/clsx)
+ - [clsx - repo](https://github.com/lukeed/clsx#readme)
