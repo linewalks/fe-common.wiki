@@ -10,24 +10,22 @@
 // 외부
 import React, { useState, useEffect } from 'react'
 import _ from 'lodash'
-import axios from 'axios'
-import fontStyle from 'MDwalks-UI/src/assets/styles/font.module.sass'
-import MockAdapter from 'axios-mock-adapter'
-import Router from 'next/router'
+import aaa from 'aaa'
+import bbb from 'bbb'
+import eee, { ggg, yyy } from 'eg'
+import xxx from 'xxx'
 import { act } from 'react-dom/test-utils'
 import { Bar, Rectangle } from 'recharts'
 import { Button, EmptyPlaceHolder, Modal } from 'MDwalks-UI'
-import { createStore } from 'redux'
-import { mount, shallow } from 'enzyme'
 import { Provider } from 'react-redux'
-import { RouterContext } from 'next-server/dist/lib/router-context'
+
 
 // 내부
 // common
 import HOSTNAME from '@app/config'
 import { callWithToken } from '@common/helpers/utils/common'
 
-//module
+// module
 import rootReducer from '@modules/store'
 import { initListResult } from '@modules/store/cohort_list/listResult'
 
