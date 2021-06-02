@@ -8,7 +8,7 @@
  - ex)
 ```js
 // 외부
-import React from 'react'
+import React, { useState, useEffect } from 'react'
 import _ from 'lodash'
 import axios from 'axios'
 import fontStyle from 'MDwalks-UI/src/assets/styles/font.module.sass'
