@@ -1,8 +1,8 @@
 *Welcome to the fe-common wiki!*
 
 ## Project
-[Project Directory Structure](https://github.com/linewalks/fe-common/wiki/Project-Directory-Structure)
-[Project-Code-Convention](https://github.com/linewalks/fe-common/wiki/Project-Code-Convention)
+- [Project Directory Structure](https://github.com/linewalks/fe-common/wiki/Project-Directory-Structure)
+- [Project-Code-Convention](https://github.com/linewalks/fe-common/wiki/Project-Code-Convention)
 
 
 ## ADRs
