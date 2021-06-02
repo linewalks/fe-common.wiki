@@ -2,7 +2,7 @@
 
 1. import 순서
  - `react → 외부 → 내부` 3가지 파트 순으로 나눈다.
- - 각 파트별 `import 이름 오름차순` (특수문자 > 알파벳)
+ - 각 파트별 `import 이름 오름차순(특수문자 > 알파벳)`으로 정렬한다.
  - `destructuring`으로만 이루어진 경우, `각 파트 마지막`에 온다.
  - optional: 내부 파트는 `common -> module(redux) -> container -> component`
  - ex)
