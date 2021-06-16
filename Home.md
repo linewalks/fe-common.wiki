@@ -2,7 +2,8 @@
 
 ## Project
 - [Project Directory Structure](https://github.com/linewalks/fe-common/wiki/Project-Directory-Structure)
-- [Project Code Convention](https://github.com/linewalks/fe-common/wiki/Project-Code-Convention)
+- [Import Order](https://github.com/linewalks/fe-common/wiki/Import-Order)
+- [Code Convention](https://github.com/linewalks/fe-common/wiki/Project-Code-Convention)
 
 
 ## ADRs
