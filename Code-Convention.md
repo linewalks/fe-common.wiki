@@ -1,4 +1,3 @@
-# Project Code Convention
 
 ## styled & inline
  - (clsx를 제외한) `style 속성이 3개 이상` 시 styled component로 구현한다. 
