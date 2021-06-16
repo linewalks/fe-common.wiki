@@ -1,5 +1,6 @@
 # Project Code Convention
 
+## 1. import 순서
 용어 정의
 ```js
 import A, { B, C } from 'ZZZ'
@@ -13,7 +14,6 @@ import A, { B, C } from '@aaa/bbb/ccc'
 - bbb: directory
 - ccc: file
 
-## 1. import 순서
  - `react → 외부 → 내부` 3가지 파트 순으로 나눔
 
 ### react
