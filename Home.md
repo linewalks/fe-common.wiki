@@ -5,7 +5,7 @@
 - [Import Order](https://github.com/linewalks/fe-common/wiki/Import-Order)
 
 ## Naming Convention
-- [Code Convention](https://github.com/linewalks/fe-common/wiki/Code-Convention)
+- [Naming Convention](https://github.com/linewalks/fe-common/wiki/Naming-Convention)
 
 
 
