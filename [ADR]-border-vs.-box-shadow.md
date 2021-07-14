@@ -1,7 +1,7 @@
 ## CSS: border vs. box-shadow
 ### 2021-07-14
 ### Status
-*Accepted *
+*Accepted*
 
 ### Context
 * border가 적용된 컴포넌트가 focus/active/error등의 상태에 따라 밀림 현상이 발견
