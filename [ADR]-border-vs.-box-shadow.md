@@ -12,10 +12,10 @@
   * 예시 코드 및 이미지
 ```css
 const WrapInputBox = styled.div`
-  ...
+  .
+  .
+  .
   border: 1px solid ${color.$grey05};
-  
-  ...
   &:focus-within {
     border: 2px solid ${color.$pmblue};
     box-shadow: 0 2px 18px 0 rgba(109, 120, 132, 0.28),
@@ -30,10 +30,10 @@ const WrapInputBox = styled.div`
 
 ```css
 const WrapInputBox = styled.div`
-  ...
+  .
+  .
+  .
   box-shadow: 0px 0px 0px 1px ${color.$grey05};
-  
-  ...
   &:focus-within {
     box-shadow: 0px 0px 0px 2px ${color.$pmblue}, /* 쉼표(,)로 다중 처리가 가능하며, border를 사용하는 값이 앞에 위치해야 한다. */
       0 2px 18px 0 rgba(109, 120, 132, 0.28); /* shadow 역할을 하는 값*/
