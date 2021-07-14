@@ -20,6 +20,7 @@ const WrapInputBox = styled.div`
     border: 2px solid ${color.$pmblue};
     box-shadow: 0 2px 18px 0 rgba(109, 120, 132, 0.28),
   }
+`
 ```
 ![](https://images.velog.io/images/goodlana/post/e4ea90e9-5e4f-48e7-b1ce-246adc56dadf/boder%20%E1%84%8C%E1%85%A5%E1%86%A8%E1%84%8B%E1%85%AD%E1%86%BC.gif)
 
@@ -38,6 +39,7 @@ const WrapInputBox = styled.div`
     box-shadow: 0px 0px 0px 2px ${color.$pmblue}, /* 쉼표(,)로 다중 처리가 가능하며, border를 사용하는 값이 앞에 위치해야 한다. */
       0 2px 18px 0 rgba(109, 120, 132, 0.28); /* shadow 역할을 하는 값*/
   }
+`
 ```
 ![](https://images.velog.io/images/goodlana/post/73760df0-899d-4db1-9656-fadf6dc4b3e0/box-shadow%20%E1%84%8C%E1%85%A5%E1%86%A8%E1%84%8B%E1%85%AD%E1%86%BC.gif)
 
