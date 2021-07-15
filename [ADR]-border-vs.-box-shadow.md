@@ -4,7 +4,7 @@
 *Accepted*
 
 ### Context
-* border가 적용된 컴포넌트가 focus/active/error등의 상태에 따라 밀림 현상이 발견
+* border 값이 있는 컴포넌트가 focus/active/error등의 상태에 따라 밀림 현상이 발견
 * 제플린 시안에 CSS의 특성이 적용되지 않으면서 발생된 문제
 
 * 현행
@@ -36,8 +36,8 @@ const WrapInputBox = styled.div`
   .
   box-shadow: 0px 0px 0px 1px ${color.$grey05};
   &:focus-within {
-    box-shadow: 0px 0px 0px 2px ${color.$pmblue}, /* 쉼표(,)로 다중 처리가 가능하며, border를 사용하는 값이 앞에 위치해야 한다. */
-      0 2px 18px 0 rgba(109, 120, 132, 0.28); /* shadow 역할을 하는 값*/
+    box-shadow: 0px 0px 0px 2px ${color.$pmblue}, /* 쉼표(,)로 다중 처리가 가능하며, border로 사용하는 값이 앞에 위치해야 한다. */
+      0 2px 18px 0 rgba(109, 120, 132, 0.28); /* 실제 shadow 역할을 하는 값*/
   }
 `
 ```
