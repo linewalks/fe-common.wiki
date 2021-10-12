@@ -2,7 +2,7 @@
 
 ## Basic Settings
 - [VSCode Extensions](https://github.com/linewalks/fe-common/wiki/VSCode-Extensions)
-- [Oh my zsh](https://github.com/linewalks/fe-common/wiki/Oh-my-zsh)
+- [Oh my zsh](https://github.com/linewalks/fe-common/wiki/[BasicSetting]Oh-my-zsh)
 - [ESLint](https://github.com/linewalks/fe-common/wiki/ESLint)
 
 
