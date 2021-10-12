@@ -64,3 +64,6 @@ module.exports = {
 ```
 
 - 기본적으로 위와 같은 룰을 사용하며, 추가 규칙이 필요한 경우 FE 회의 시에 제안하여 적용하도록 합니다.
+- 아래 에러 발생 시 object-curly-newline 을 주석처리하거나 제거해주세요.
+
+  ```.eslintrc.js: Configuration for rule "object-curly-newline" is invalid: Value```
