@@ -1,5 +1,11 @@
 *Welcome to the fe-common wiki!*
 
+## Basic Settings
+- [VSCode Extensions](https://github.com/linewalks/fe-common/wiki/VSCode-Extensions)
+- [Oh my zsh](https://github.com/linewalks/fe-common/wiki/Oh-my-zsh)
+- [ESLint](https://github.com/linewalks/fe-common/wiki/ESLint)
+
+
 ## Code Convention
 - [Project Directory Structure](https://github.com/linewalks/fe-common/wiki/Project-Directory-Structure)
 - [Import Order](https://github.com/linewalks/fe-common/wiki/Import-Order)
