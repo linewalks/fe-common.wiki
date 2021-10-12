@@ -1,7 +1,7 @@
 *Welcome to the fe-common wiki!*
 
 ## Basic Settings
-- [VSCode Extensions](https://github.com/linewalks/fe-common/wiki/VSCode-Extensions)
+- [VSCode](https://github.com/linewalks/fe-common/wiki/%5BBasic-Settings%5D-VSCode)
 - [Oh my zsh](https://github.com/linewalks/fe-common/wiki/%5BBasic-Settings%5D-Oh-my-zsh)
 - [ESLint](https://github.com/linewalks/fe-common/wiki/%5BBasic-Settings%5D-ESLint)
 
