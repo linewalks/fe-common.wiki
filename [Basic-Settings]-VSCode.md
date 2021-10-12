@@ -29,7 +29,7 @@
 > 프로젝트 구성에 따라 .prettier.json 등의 형태로 추출하여 사용 가능합니다.
 - ESLint 설정
     - 프로젝트 구성 시 ESLint 설정을 수행합니다.
-    - [[Editor] ESLint 설정](https://yona.linewalks.com/Tech-Team/Front-End-Common/post/4)
+    - [[Editor] ESLint 설정](https://github.com/linewalks/fe-common/wiki/%5BBasic-Settings%5D-ESLint)
 
 ## 아래는 기타 vscode의 extension입니다. 취향에 따라 설치해서 사용하시면 좋습니다.
 ### Rename Tag
