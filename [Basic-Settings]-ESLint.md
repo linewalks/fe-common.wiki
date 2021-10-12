@@ -1,5 +1,5 @@
 ## 전제조건
-- [vscode prettier 설정](https://github) 이 전제되어야 합니다.
+- [vscode prettier 설정](https://github.com/linewalks/fe-common/wiki/%5BBasic-Settings%5D-VSCode) 이 전제되어야 합니다.
 
 ## 설치
 - vscode extension에서 eslint를 설치합니다.
