@@ -26,7 +26,7 @@
 - [[Accepted] className 관련 라이브러리(clsx) 사용 룰](https://github.com/linewalks/fe-common/wiki/%5BADR%5D-className-%EA%B4%80%EB%A0%A8-%EB%9D%BC%EC%9D%B4%EB%B8%8C%EB%9F%AC%EB%A6%AC(clsx)-%EC%82%AC%EC%9A%A9-%EB%A3%B0)
   - 효율적인 className 관리를 위한 clsx 라이브러리 사용 규칙 논의
 
-- [[Accepted] Component vs. Container](https://github.com/linewalks/fe-common/wiki/%5BADR%5D-Component-vs.-Container)
+- [[Canceled~Accepted~] Component vs. Container](https://github.com/linewalks/fe-common/wiki/%5BADR%5D-Component-vs.-Container)
   - 애매하게 나눠진 Container 와 Component 의 역할 정의를 위한 논의
 
 - [[Accepted] nextjs redux 구조를 어떻게 가져가면 좋을까?](https://github.com/linewalks/fe-common/wiki/%5BADR%5D-nextjs---redux-%EA%B5%AC%EC%A1%B0%EB%A5%BC-%EC%96%B4%EB%96%BB%EA%B2%8C-%EA%B0%80%EC%A0%B8%EA%B0%80%EB%A9%B4-%EC%A2%8B%EC%9D%84%EA%B9%8C%3F)
