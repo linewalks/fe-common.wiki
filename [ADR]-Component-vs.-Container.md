@@ -1,7 +1,8 @@
 ## Component vs. Container
-### 2021-04-07
+### ~2021-04-07~ 2021-10-13
 ### Status
-*Accepted*
+~*Accepted*~
+**Canceled**
 
 ### Context
 * 구조를 설계할 때 컴포넌트에서 단순한 연산이 처리가 될 때가 있는데 가끔은 컴포넌트가 아닌 것처럼 보임
