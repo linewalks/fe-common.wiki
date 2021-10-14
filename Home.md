@@ -12,7 +12,6 @@
 - [Library Usage Rule](https://github.com/linewalks/fe-common/wiki/Library-Usage-Rule)
 ## Naming Convention
 - [Naming Convention](https://github.com/linewalks/fe-common/wiki/Naming-Convention)
-- [List Component Convention](https://github.com/linewalks/fe-common/wiki/List-Component-Naming)
 ## Markup Convention
 - [Markup Convention](https://github.com/linewalks/fe-common/wiki/Linewalks-markup-convention)
 
