@@ -19,6 +19,9 @@
 ## ADRs
 * 최신이 위로
 
+- [[Accepted] Tailwind + SCSS -> LWDS 도입](https://github.com/linewalks/fe-common/wiki/%5BADR%5D-Tailwind---SCSS---LWDS-%EB%8F%84%EC%9E%85)
+  - Styled component를 대체할 Tailwind + SCSS 도입 필요성 논의
+
 - [[Accepted] border vs. box-shadow](https://github.com/linewalks/fe-common/wiki/%5BADR%5D-border-vs.-box-shadow)
   - box-shadow가 border의 역할을 대체해야 하는 경우 논의
 
