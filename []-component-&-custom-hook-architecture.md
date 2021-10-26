@@ -16,9 +16,24 @@
 - 특정 로직 (혹은 state) 단위로 custom hook 활용하여 비즈니스 로직 관리
 - component가 presenter의 역할에 가까워지겠지만, 순수한 presenter 역할을 수행하기 위해 무리하게 component 혹은 custom hook을 나누는 코드는 지양
 - (기능별 구분, 확장성 등을 이유로) 초창기부터 무리하게 작은 단위로 component 및 custom hook를 나누게되면 개발 및 유지보수의 불편함이 생길 가능성 존재 (ex. 아토믹 디자인)
+- ex)
 
-ex)
-- Profile을 조회하거나 변경하는 component
+    - userInfo 관련 state 및 로직 custom hook
+```js
+const useUserInfo = (add, reset) => {
+// 유저 정보 관련 state, 입력 및 변경 로직. …
+  return {
+    email,
+    name,
+    onSubmit,
+    handleChange,
+    handleReset,
+    // …
+  }
+}
+```
+
+    - Profile을 조회하거나 변경하는 component
 ```js
 const Profilee = () => {
   const {
@@ -40,20 +55,6 @@ const Profilee = () => {
 }
 ```
 
-- userInfo 관련 state 및 로직 custom hook
-```js
-const useUserInfo = (add, reset) => {
-// 유저 정보 관련 state, 입력 및 변경 로직. …
-  return {
-    email,
-    name,
-    onSubmit,
-    handleChange,
-    handleReset,
-    // …
-  }
-}
-```
 
 ### Consequences
 - CLUE 신규 feature…?
