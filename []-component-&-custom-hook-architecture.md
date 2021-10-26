@@ -20,22 +20,23 @@
 ex)
 - Profile을 조회하거나 변경하는 component
 ```js
-const Profile = () => {
-    const {
+const Profilee = () => {
+  const {
     email,
     name,
     onSubmit,
     handleChange,
     handleReset,
-…
-  } = useUserInfo( )
+    //…
+  } = useUserInfo()
 
- return 
-<>
-<div> {email} </div>
-<input onChange={handleChange} value={name}></div>
-// UI …
-</>
+  return (
+    <>
+      <div> {email} </div>
+      <input type="text" value={name} onChange={handleChange} />
+      {/* UI … */}
+    </>
+  )
 }
 ```
 
@@ -49,7 +50,7 @@ const useUserInfo = (add, reset) => {
     onSubmit,
     handleChange,
     handleReset,
-…
+    // …
   }
 }
 ```
