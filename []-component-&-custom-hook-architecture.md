@@ -31,6 +31,7 @@ const useUserInfo = (add, reset) => {
   }
 }
 ```
+-
     - Profile을 조회하거나 변경하는 component
 ```js
 const Profilee = () => {
@@ -57,8 +58,8 @@ const Profilee = () => {
 - CLUE 신규 feature…?
 
 ### References
-- [react custom hook 만들기] (https://ko.reactjs.org/docs/hooks-custom.html)
-- [Dan Abramov (redux 창시자) : Presentational and Container Components] (https://medium.com/@dan_abramov/smart-and-dumb-components-7ca2f9a7c7d0)
-- [Dan Abramov 관련 트윗] (https://twitter.com/dan_abramov/status/1056158199877943297)
+- [react custom hook 만들기](https://ko.reactjs.org/docs/hooks-custom.html)
+- [Dan Abramov (redux 창시자) : Presentational and Container Components](https://medium.com/@dan_abramov/smart-and-dumb-components-7ca2f9a7c7d0)
+- [Dan Abramov 관련 트윗](https://twitter.com/dan_abramov/status/1056158199877943297)
 
 
