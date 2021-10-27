@@ -1,13 +1,14 @@
 # 단방향 통신의 한계와 WebSocket의 등장
 
-1. socket 이전에는 HTTP 단방향 통신의 한계점을 극복하기 위해 `Polling`, `Long Polling`, `Streaming` 등의 방법을 활용하였습니다.
-2. 하지만 이러한 방식은 몇 가지 한계점이 존재합니다.
-- HTTP 헤더를 전송해 전체 파일 크기가 커진다.
-- 클라이언트 혹은 서버 중 한쪽이 완료될 때까지 기다려야 하는 반이중 통신 방식. (완전한 양방향 통신이 아니다.)
-- 서버의 많은 자원을 소모한다.
+- socket 이전에는 HTTP 단방향 통신의 한계점을 극복하기 위해 `Polling`, `Long Polling`, `Streaming` 등의 방법을 활용하였습니다.
+- 하지만 이러한 방식은 몇 가지 한계점이 존재합니다.
+ - HTTP 헤더를 전송해 전체 파일 크기가 커진다.
+ - 클라이언트 혹은 서버 중 한쪽이 완료될 때까지 기다려야 하는 반이중 통신 방식. (완전한 양방향 통신이 아니다.)
+ - 서버의 많은 자원을 소모한다.
 
-3. 이를 해결하기 위해 `HTML5`와 `WebSocket`이 등장하였으며, 이로써 완전한 양방형 통신이 가능해집니다.
-4. 웹소켓이 항상 정답은 아닙니다. `SSE`, `WebRTC` 등과 같은 기술을 통해, 좀 더 간단하게 혹은 웹소켓의 한계를 극복할 수도 있습니다.
+- 이를 해결하기 위해 `HTML5`와 `WebSocket`이 등장하였으며, 이로써 완전한 양방형 통신이 가능해집니다.
+- 웹소켓이 항상 정답은 아닙니다. `SSE`, `WebRTC` 등과 같은 기술을 통해, 좀 더 간단하게 혹은 웹소켓의 한계를 극복할 수도 있습니다.
+
 
 # WebSocket API
 
@@ -16,8 +17,8 @@
 - 전반적인 웹소켓의 원리를 이해하기 위해 먼저 `바닐라JS 채팅 예제`를 살펴보고, 그 후에 많이 사용되는 `socket.io-client`을 활용한 예제를 살펴보겠습니다.
 - 데이터 타입 및 구조는 예제와 다르게 구성할 수도 있으며, 예제에서는 간단하게 `console.log`를 활용하였지만 `innerHTML` 등을 활용하여 간단하게 렌더링하며 확인하실 수도 있습니다.
 
-1. 지원 브라우저 확인
 
+##1. 지원 브라우저 확인
    - 약 97% 이상의 브라우저에서 환경에서 WebSocket이 활용 가능하나, 필요에 따라서 호환성 체크를 넣을 수 있습니다.
 
    ```js
@@ -26,21 +27,19 @@
    if(window[“WebSocket”])
    ```
 
-2. socket instance 생성
 
-- `new WebSocket` 명령어로 간단하게 socket instance 생성이 가능합니다.
-- 즉, 유효한 URL만 알면 하나의 명령어로 지정된 서버에 연결할 수 있습니다.
+##2. socket instance 생성
+ - `new WebSocket` 명령어로 간단하게 socket instance 생성이 가능합니다.
+ - 즉, 유효한 URL만 알면 하나의 명령어로 지정된 서버에 연결할 수 있습니다.
 
 ```js
 // 해당 주소는 webscket.org에서 제공하는 test 주소
 const socket = new WebSocket('ws://echo.websocket.org')
 ```
 
-3. 이벤트
-
-- socket 통신의 특정 상황이 되었을 때, 이하 이벤트들이 자동으로 발생됩니다.
-
-  1. OnOpen : 메세지를 보낼 준비가 된 상태 (socket이 연결되었을 때)
+##3. 이벤트
+ - socket 통신의 특정 상황이 되었을 때, 이하 이벤트들이 자동으로 발생됩니다.
+ ###1. OnOpen : 메세지를 보낼 준비가 된 상태 (socket이 연결되었을 때)
 
   ```js
   socket.onopen = function (event) {
@@ -48,8 +47,7 @@ const socket = new WebSocket('ws://echo.websocket.org')
   }
   ```
 
-  2. OnMessage : 서버가 메세지를 보낼 때마다 해당 이벤트가 발생 (클라이언트 입장에서는 메세지가 도착했을 때)
-
+  ###2. OnMessage : 서버가 메세지를 보낼 때마다 해당 이벤트가 발생 (클라이언트 입장에서는 메세지가 도착했을 때)
   - video 파일도 전송 및 렌더가 가능하지만, video의 경우 `WebRTC` 등을 활용하는 것이 더 효율적이기에 json과 image 예제를 다뤄보겠습니다.
 
   ```js
@@ -76,7 +74,7 @@ const socket = new WebSocket('ws://echo.websocket.org')
   }
   ```
 
-  3. OnClose : 연결 종료 이벤트로 서버 혹은 클라이언트의 요청, TCP 에러로 발생 가능합니다.
+  ###3. OnClose : 연결 종료 이벤트로 서버 혹은 클라이언트의 요청, TCP 에러로 발생 가능합니다.
 
   ```js
   socket.onclose = function (event) {
@@ -99,7 +97,7 @@ const socket = new WebSocket('ws://echo.websocket.org')
   }
   ```
 
-  4. onerror : 예상치 못한 에러가 발생하였을때 나타나며, onerror 뒤에는 항상 onclose 이벤트가 발생합니다.
+  ###4. onerror : 예상치 못한 에러가 발생하였을때 나타나며, onerror 뒤에는 항상 onclose 이벤트가 발생합니다.
 
   ```js
   socket.onerror = function (event) {
@@ -108,9 +106,9 @@ const socket = new WebSocket('ws://echo.websocket.org')
   ```
 
 
-4. 메소드 : 소켓통신이 접속된 경우, 이하 메소드로 이벤트를 발생시킬 수 있습니다.
+##4. 메소드 : 소켓통신이 접속된 경우, 이하 메소드로 이벤트를 발생시킬 수 있습니다.
 
-   1. send : 메세지 전송
+   ###1. send : 메세지 전송
 
    ```js
    buttonSendMessage.onclick = (event) => {
@@ -120,7 +118,7 @@ const socket = new WebSocket('ws://echo.websocket.org')
    }
    ```
 
-   2. close : 접속 종료
+   ###2. close : 접속 종료
 
    ```js
    buttonStop.onclick = (event) => {
@@ -130,27 +128,22 @@ const socket = new WebSocket('ws://echo.websocket.org')
    }
    ```
 
-5. 속성
-
+##5. 속성
 - 웹소켓에는 `url`, `protocol`, `readyState`, `bufferedAmount`, `binaryType` 등과 같은 직관적인 이름의 속성을 가지고 있어 활용할 수 있습니다.
 
 
-
 # 'socket.io-client'
-
 - `socket.io-client` 라이브러리를 활용하여 웹소켓보다 편하고 다양한 환경에서 소켓통신을 구현할 수 있습니다.
 - 클라이언트와 서버 모두 해당 라이브러리를 사용해야 하며, 이해를 위해 서버 사이드 예제도 간단한게 추가해보았습니다.
 - Node.js의 경우 Socket IO 외에도 WebSocket-Node, Node WebSocket Server 등 다양한게 존재합니다.
 - Python의 경우 Tornado, Pywebsocket, Autobahn, txWS, WebSocket for Python 등이 있습니다.
 
-1. on / emit
-
+##1. on / emit
 - `on`을 통해서 특정 이벤트 상황을 감지하고, `emit`을 통해서 이벤트를 발생 시키는 간단한 로직입니다.
 - `이벤트명`과 `데이터 포맷` 등은 API를 구현하듯이 서버와 클라이언트가 맞추면 됩니다.
 
-1-1. 클라이언트
-
-```js
+ ###1-1. 클라이언트
+ ```js
 import io from 'socket.io-client'
 
 const socketClient = io('http://192.168.43.183:3000')
@@ -172,9 +165,9 @@ socketClient.on('connect', (socket) => {
 socketClient.emit('sendMessage', { data: '여기 사람이 죽었다구요!!' })
 ```
 
-1-2. 서버
+ ###1-2. 서버
 
-```js
+ ```js
   io.on('sendMessage', (msg, roomName) => {
        // 메세지 관련 로직…
        console.log(msg)
@@ -191,8 +184,7 @@ socket.broadcast.emit('dead', { data: ‘사망자가 발생하였습니다.’ 
 io.to('성기훈').emit('gooseul' { data: '우린 깐부잖아~’ });
 ```
 
-2. Namespace
-
+##2. Namespace
 - Socket.io에는 네임스페이스가 존재하며 전체 메세지를 보내는 것은 `/` 네임스페이스에 메세지를 보내는 개념으로 생각해볼 수 있습니다.
 - 연결 처리는 각각 이뤄지기에 연결 콜백을 만들어줘야 합니다.
 - 이로써 특정 상황 혹은 같은 네임스페이스에 연결된 사람들끼리만 통신을 할 수 있습니다.
@@ -209,12 +201,11 @@ squidGame.on('connect', (socket) => {
 io.connect(‘호스트/오징어게임')
 ```
 
-3. Room
-
+##3. Room
    - 채팅방의 룸과 같은 개념으로 네임스페이스가 품고 있는 하위 개념입니다.
    - 서버 사이드에서 직접 관리(참여 및 탈퇴)를 하는 것이 네임스페이스와 가장 큰 차이점입니다.
 
-   3-1. 서버
+   ###3-1. 서버
 
    ```js
    // 특정 방에 참가합니다.
@@ -244,7 +235,7 @@ io.connect(‘호스트/오징어게임')
    })
    ```
 
-   3-2. 클라이언트
+   ###3-2. 클라이언트
 
    ```js
    function enableSquidGame() {
