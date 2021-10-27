@@ -2,8 +2,6 @@
 ### 2021-10-27
 ### Status
 *Accepted*
-
-### Status
 ### Context
 - 기존 container & component(presenter) 구조의 단점 및 불편함 대두
     - 의미없는 props drilling 발생
