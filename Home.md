@@ -19,6 +19,9 @@
 ## ADRs
 * 최신이 위로
 
+- [[Accepted] component & custom hook architecture ](https://github.com/linewalks/fe-common/wiki/%5BADR%5D-component-&-custom-hook-architecture)
+  - container 구분 없는 독립적인 component 단위의 새로운 구조 도입 논의
+
 - [[Accepted] Tailwind + SCSS -> LWDS 도입](https://github.com/linewalks/fe-common/wiki/%5BADR%5D-Tailwind---SCSS---LWDS-%EB%8F%84%EC%9E%85)
   - Styled component를 대체할 Tailwind + SCSS 도입 필요성 논의
 
