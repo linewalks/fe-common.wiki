@@ -39,7 +39,8 @@ const socket = new WebSocket('ws://echo.websocket.org')
 
 ## 3. 이벤트
  - socket 통신의 특정 상황이 되었을 때, 이하 이벤트들이 자동으로 발생됩니다.
- ### 3-1. OnOpen : 메세지를 보낼 준비가 된 상태 (socket이 연결되었을 때)
+ ### 3-1. OnOpen
+ - 메세지를 보낼 준비가 된 상태 (socket이 연결되었을 때)
 
   ```js
   socket.onopen = function (event) {
@@ -47,7 +48,8 @@ const socket = new WebSocket('ws://echo.websocket.org')
   }
   ```
 
-  ### 3-2. OnMessage : 서버가 메세지를 보낼 때마다 해당 이벤트가 발생 (클라이언트 입장에서는 메세지가 도착했을 때)
+  ### 3-2. OnMessage
+  - 서버가 메세지를 보낼 때마다 해당 이벤트가 발생 (클라이언트 입장에서는 메세지가 도착했을 때)
   - video 파일도 전송 및 렌더가 가능하지만, video의 경우 `WebRTC` 등을 활용하는 것이 더 효율적이기에 json과 image 예제를 다뤄보겠습니다.
 
   ```js
@@ -74,7 +76,8 @@ const socket = new WebSocket('ws://echo.websocket.org')
   }
   ```
 
-  ### 3-3. OnClose : 연결 종료 이벤트로 서버 혹은 클라이언트의 요청, TCP 에러로 발생 가능합니다.
+  ### 3-3. OnClose
+  - 연결 종료 이벤트로 서버 혹은 클라이언트의 요청, TCP 에러로 발생 가능합니다.
 
   ```js
   socket.onclose = function (event) {
@@ -97,7 +100,8 @@ const socket = new WebSocket('ws://echo.websocket.org')
   }
   ```
 
-  ### 3-4. onerror : 예상치 못한 에러가 발생하였을때 나타나며, onerror 뒤에는 항상 onclose 이벤트가 발생합니다.
+  ### 3-4. onerror
+  - 예상치 못한 에러가 발생하였을때 나타나며, onerror 뒤에는 항상 onclose 이벤트가 발생합니다.
 
   ```js
   socket.onerror = function (event) {
@@ -106,9 +110,11 @@ const socket = new WebSocket('ws://echo.websocket.org')
   ```
 
 
-## 4. 메소드 : 소켓통신이 접속된 경우, 이하 메소드로 이벤트를 발생시킬 수 있습니다.
+## 4. 메소드
+- 소켓통신이 접속된 경우, 이하 메소드로 이벤트를 발생시킬 수 있습니다.
 
-   ### 4-1. send : 메세지 전송
+   ### 4-1. send
+   - 메세지 전송
 
    ```js
    buttonSendMessage.onclick = (event) => {
@@ -118,7 +124,8 @@ const socket = new WebSocket('ws://echo.websocket.org')
    }
    ```
 
-   ### 4-2. close : 접속 종료
+   ### 4-2. close
+   - 접속 종료
 
    ```js
    buttonStop.onclick = (event) => {
