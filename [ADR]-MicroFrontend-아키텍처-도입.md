@@ -10,18 +10,25 @@
     - 과도한 빌드 시간
     - 테스트 코드의 중복, 종속성 문제
     - 인원 증가에 대한 프로젝트 개발 담당 분할 및 통합 문제
+
 - MSA 기반의 MicroFrontend 아키텍처 도입 논의
 
 ### Decision
 - 독립 구성 가능한 로직과 common 컴포넌트 위주로 우선 분할
+
 - 모듈 통합은 Webpack ModuleFederation Plugin을 통한 RunTime Integration 방식 사용
     - Webpack을 활용한 안정적인 번들러 구성
     - 중복 모듈과 단일 모듈에 대한 효율적인 관리
     - hooks의 자유로운 사용
+
 - 모듈 사용은 Code Splitting을 통한 동적 import 기법을 활용
+
 - NextJS(SSR) 환경에 대한 Webpack 설정 구성 필요
 
-ex) Webpack ModuleFederation Plugin을 통한 MFE 구축 예시
+
+### Example
+
+#### Webpack ModuleFederation Plugin을 통한 MFE 구축 예시
 
 - module export
 
