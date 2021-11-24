@@ -18,7 +18,7 @@
 
 ## ADRs
 * 최신이 위로
-- [[ADRs] MicroFrontend 아키텍처 도입](https://github.com/linewalks/fe-common/wiki/%5BADR%5D-MicroFrontend-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98-%EB%8F%84%EC%9E%85)
+- [[Accepted] MicroFrontend 아키텍처 도입](https://github.com/linewalks/fe-common/wiki/%5BADR%5D-MicroFrontend-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98-%EB%8F%84%EC%9E%85)
   - MSA 기반의 MicroFrontEnd 아키텍처 도입 논의
 
 - [[Accepted] component & custom hook architecture ](https://github.com/linewalks/fe-common/wiki/%5BADR%5D-component-&-custom-hook-architecture)
