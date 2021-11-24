@@ -1,10 +1,9 @@
 ## MicroFrontend 아키텍처 도입
 
-Accepted
-
 ### 2021-11-24
 
 ### Status
+Accepted
 
 ### Context
 - 프로젝트가 점차 거대해지면서 예상되는 문제점 대두
