@@ -86,12 +86,12 @@ module.exports = {
 import React, { lazy, Suspense } from 'react'
 import ReactDOM from 'react-dom'
 
-const App = lazy(() => import('router/App')) // load module
+const RemoteButton = lazy(() => import('router/Button')) // load module
 
 ReactDOM.render(
   <React.StrictMode>
     <Suspense fallback={<div>로딩중...</div>}>
-      <App />
+      <RemoteButton>Click Me</RemoteButton>
     </Suspense>
   </React.StrictMode>,
   document.getElementById('root'),
