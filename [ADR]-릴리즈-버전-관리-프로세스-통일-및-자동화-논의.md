@@ -15,7 +15,7 @@ Proposed
     - git tag : commit을 참조하기 위한 이름
     - CHANGELOG.md : 프로젝트 변경 이력 관리 문서
     - standard-version : 프로젝트의 버전을 자동으로 관리하기 위해 사용하는 패키지
-- 버전 관리는 유의적 명세를 따름
+- 버전 관리는 유의적 버전 관리 명세를 따름
 - `.versionrc` 를 통한 CHANGELOG.md 명시 기준은 linewalks에서 사용 중인 [commit type](https://github.com/linewalks/dev-common/wiki/Commit-%EA%B0%80%EC%9D%B4%EB%93%9C)을 활용
 
 ### Decision
