@@ -18,7 +18,7 @@
 
 ## ADRs
 * 최신이 위로
-- [[Proposed] 릴리즈 버전 관리 프로세스 통일 및 자동화 논의](https://github.com/linewalks/fe-common/wiki/%5BADR%5D-%EB%A6%B4%EB%A6%AC%EC%A6%88-%EB%B2%84%EC%A0%84-%EA%B4%80%EB%A6%AC-%ED%94%84%EB%A1%9C%EC%84%B8%EC%8A%A4-%ED%86%B5%EC%9D%BC-%EB%B0%8F-%EC%9E%90%EB%8F%99%ED%99%94-%EB%85%BC%EC%9D%98)
+- [[Accepted] 릴리즈 버전 관리 프로세스 통일 및 자동화 논의](https://github.com/linewalks/fe-common/wiki/%5BADR%5D-%EB%A6%B4%EB%A6%AC%EC%A6%88-%EB%B2%84%EC%A0%84-%EA%B4%80%EB%A6%AC-%ED%94%84%EB%A1%9C%EC%84%B8%EC%8A%A4-%ED%86%B5%EC%9D%BC-%EB%B0%8F-%EC%9E%90%EB%8F%99%ED%99%94-%EB%85%BC%EC%9D%98)
   - standard-version과 CHANGELOG.md 를 통한 버전 관리 프로세스 도입 논의
 
 - [[Accepted] MicroFrontend 아키텍처 도입](https://github.com/linewalks/fe-common/wiki/%5BADR%5D-MicroFrontend-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98-%EB%8F%84%EC%9E%85)
