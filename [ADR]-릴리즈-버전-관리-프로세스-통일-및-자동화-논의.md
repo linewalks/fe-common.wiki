@@ -3,7 +3,7 @@
 ### 2021-12-22
 
 ### Status
-Proposed 
+Accepted
 
 ### Context
 - 릴리즈 버전 관리에 대한 프로세스 통일 및 자동화의 필요성 증가
@@ -75,21 +75,23 @@ standard-version에서 CHANGELOG.md 를 commit을 통해 자동으로 구성할 
 ```json
 {
   "types": [
-    { "type": "chore", "section": "Others", "hidden": false },
+    { "type": "chore", "section": "Others", "hidden": true },
     { "type": "feat", "section": "Features", "hidden": false },
     { "type": "fix", "section": "Bug Fixes", "hidden": false },
-    { "type": "improvement", "section": "Feature Improvements", "hidden": false },
+    { "type": "improvement", "section": "Feature Improvements", "hidden": true },
     { "type": "docs", "section": "Docs", "hidden": false },
-    { "type": "style", "section": "Styling", "hidden": false },
-    { "type": "refactor", "section": "Code Refactoring", "hidden": false },
-    { "type": "test", "section": "Tests", "hidden": false },
-    { "type": "package", "section": "Packages", "hidden": false }
+    { "type": "style", "section": "Styling", "hidden": true },
+    { "type": "refactor", "section": "Code Refactoring", "hidden": true },
+    { "type": "test", "section": "Tests", "hidden": true },
+    { "type": "package", "section": "Packages", "hidden": true }
   ]
 }
 ```
 
-
 ### Consequence
+- 도입 결정
+- 모든 프로젝트에 대해 CHANGELOG.md 관리 필수적 (릴리즈 노트 역할)
+- 추후 버전 관리 방법 및 commit 관리 내용 개선 필요
 
 ### Reference
 - [유의적 버전 관리 명세](https://semver.org/lang/ko/)
