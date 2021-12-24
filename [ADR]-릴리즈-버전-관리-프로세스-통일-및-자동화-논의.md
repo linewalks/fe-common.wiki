@@ -41,7 +41,8 @@ yarn add -D standard-version
 #### ✅ 버전 등록
 1. release branch 구성
     - `git checkout -b feat.{version}` e.g) git checkout -b feat.v0.0.5
-2. release commit 생성
+2. 구성할 버전에 반영할 빌드 파일이 최신화되었는지 확인
+3. release commit 생성
     - `yarn release` -> 버전 commit, git tag 생성, CHANGELOG.md 업데이트
 ```bash
 first release
@@ -52,16 +53,16 @@ custom version
 
 minor, alpha, prerelease 버전 등은 standard-version 패키지 github 참고
 ```
-3. release commit 저장
+4. release commit 저장
     - `git push origin feat.{version}` e.g) git push origin feat.v0.0.5
-4. remote에 git tag 반영
+5. remote에 git tag 반영
     - `git push --follow-tags origin {version}` e.g) git push --follow-tags origin v0.0.5
-5. 프로젝트 홈페이지에서 feat.{version} base branch main 으로 하여 PR 생성
+6. 프로젝트 홈페이지에서 feat.{version} base branch main 으로 하여 PR 생성
     - 제목: {version} release
     - 내용: CHANGELOG 에 있는 정보 모두
     - e.g: https://github.com/linewalks/lwds/pull/77
-6. 병합
-7. main 브랜치에서 `git pull origin main`
+7. 병합
+8. main 브랜치에서 `git pull origin main`
 
 #### commit 형식
 - 자동 CHANGELOG.md 구성을 위한 commit 형식
