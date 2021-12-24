@@ -71,7 +71,7 @@ minor, alpha, prerelease 버전 등은 standard-version 패키지 github 참고
 
 #### `.versionrc` 구성
 standard-version에서 CHANGELOG.md 를 commit을 통해 자동으로 구성할 때 사용하는 설정
-> hidden 논의 필요
+
 ```json
 {
   "types": [
