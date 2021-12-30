@@ -39,6 +39,8 @@ yarn add -D standard-version
 3. `.versionrc` 설정 파일 추가 - [하단 참고](https://github.com/linewalks/fe-common/wiki/%5BADR%5D-%EB%A6%B4%EB%A6%AC%EC%A6%88-%EB%B2%84%EC%A0%84-%EA%B4%80%EB%A6%AC-%ED%94%84%EB%A1%9C%EC%84%B8%EC%8A%A4-%ED%86%B5%EC%9D%BC-%EB%B0%8F-%EC%9E%90%EB%8F%99%ED%99%94-%EB%85%BC%EC%9D%98#versionrc-%EA%B5%AC%EC%84%B1)
 
 #### ✅ 버전 등록
+0. main branch가 최신화 되어있는지 확인
+    - git pull origin
 1. release branch 구성
     - `git checkout -b feat.{version}` e.g) git checkout -b feat.v0.0.5
 2. 구성할 버전에 반영할 빌드 파일이 최신화되었는지 확인
