@@ -19,7 +19,7 @@
 ## ADRs
 * 최신이 위로
 - [[Proposed] useCallback과 ref props를 통한 DOMElement 참조 방법 개선](https://github.com/linewalks/fe-common/wiki/%5BADR%5D-useEffect%EC%99%80-useRef%EB%A5%BC-%ED%86%B5%ED%95%9C-DOMElement-%EC%B0%B8%EC%A1%B0-%EB%B0%A9%EB%B2%95-%EA%B0%9C%EC%84%A0)
-  - useEffect와 useRef를 통한 DOMElement 참조 로직 개선 논의
+  - useEffect와 useRef를 사용한 DOMElement 참조 로직 개선 논의
 
 - [[Accepted] 릴리즈 버전 관리 프로세스 통일 및 자동화 논의](https://github.com/linewalks/fe-common/wiki/%5BADR%5D-%EB%A6%B4%EB%A6%AC%EC%A6%88-%EB%B2%84%EC%A0%84-%EA%B4%80%EB%A6%AC-%ED%94%84%EB%A1%9C%EC%84%B8%EC%8A%A4-%ED%86%B5%EC%9D%BC-%EB%B0%8F-%EC%9E%90%EB%8F%99%ED%99%94-%EB%85%BC%EC%9D%98)
   - standard-version과 CHANGELOG.md 를 통한 버전 관리 프로세스 도입 논의
