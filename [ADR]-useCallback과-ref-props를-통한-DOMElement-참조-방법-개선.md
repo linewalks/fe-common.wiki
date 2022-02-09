@@ -74,7 +74,8 @@ function useClientRect() {
 ```
 
 ### Consequence
-- 위 내용이 받아들여지면 기존에 useEffect dependency DOM 참조 방식에 대한 로직을 개선해야함 (ex: useElementRect)
+- useEffect dependency DOM 참조 방식에 대한 로직을 개선(ex: useElementRect)
+- 추후 관련 로직 구성 시 해당 ADR의 내용을 참고
 
 ### Reference
 - [useEffect의 dependency로 DOM요소를 다루는 것이 안전할까?](https://stackoverflow.com/questions/60476155/is-it-safe-to-use-ref-current-as-useeffects-dependency-when-ref-points-to-a-dom)
