@@ -10,6 +10,8 @@
 - [Project Directory Structure](https://github.com/linewalks/fe-common/wiki/Project-Directory-Structure)
 - [Import Order](https://github.com/linewalks/fe-common/wiki/Import-Order)
 - [Library Usage Rule](https://github.com/linewalks/fe-common/wiki/Library-Usage-Rule)
+- [Props Usage Order Rule](https://github.com/linewalks/fe-common/wiki/Props-Usage-Order-Rule)
+
 ## Naming Convention
 - [Naming Convention](https://github.com/linewalks/fe-common/wiki/Naming-Convention)
 ## Markup Convention
