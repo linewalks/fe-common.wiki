@@ -1,4 +1,4 @@
-## useSelect와 Redux Store 업데이트를 통한 불필요한 리렌더링 트리거 문제 개선
+## useSelect와 Redux Store 업데이트를 통한 불필요한 리렌더링 개선
 
 ### 2022-04-05
 
