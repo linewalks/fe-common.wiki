@@ -56,7 +56,7 @@ const { counterCnt } = useSelector(
 ```
 
 
-- [shallowEqual, deepEqual 리렌더링 비교 예제](https://codesandbox.io/s/charming-boyd-jxkdp9?file=/src/container/Counter.js)
+- [shallowEqual, deepEqual 리렌더링 비교 예제](https://codesandbox.io/s/useselector-nae-shallowequal-deepequal-rirendeoring-bigyo-jxkdp9)
 
 <br />
 
