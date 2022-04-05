@@ -20,6 +20,9 @@
 
 ## ADRs
 * 최신이 위로
+- [[Proposed] useSelect와 Redux Store 업데이트로 인한 불필요한 리렌더링 개선](https://github.com/linewalks/fe-common/wiki/%5BADR%5D-useSelect%EC%99%80-Redux-Store-%EC%97%85%EB%8D%B0%EC%9D%B4%ED%8A%B8%EB%A1%9C-%EC%9D%B8%ED%95%9C-%EB%B6%88%ED%95%84%EC%9A%94%ED%95%9C-%EB%A6%AC%EB%A0%8C%EB%8D%94%EB%A7%81-%EA%B0%9C%EC%84%A0)
+  - redux 스토어 구독으로 인한 리렌더링 문제 개선 논의
+
 - [[Accepted] useCallback과 ref props를 통한 DOMElement 참조 방법 개선](https://github.com/linewalks/fe-common/wiki/%5BADR%5D-useCallback%EA%B3%BC-ref-props%EB%A5%BC-%ED%86%B5%ED%95%9C-DOMElement-%EC%B0%B8%EC%A1%B0-%EB%B0%A9%EB%B2%95-%EA%B0%9C%EC%84%A0)
   - useEffect와 useRef를 사용한 DOMElement 참조 로직 개선 논의
 
