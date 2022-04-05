@@ -138,4 +138,5 @@ const FeatureSideSection = () => {
 ### Reference
 - [useSelector 구조](https://react-redux.js.org/api/hooks#useselector)
 - [useSelector 최적화](https://react.vlpt.us/redux/08-optimize-useSelector.html)
+- [React 에서 useSelector 최적화 하는 3가지 방법](https://blog.woolta.com/categories/1/posts/200)
 - [Redux ShallowEqual Code](https://github.com/reduxjs/react-redux/blob/master/src/utils/shallowEqual.ts)
