@@ -29,6 +29,8 @@ const state1 = { name: 'test' }
 const state2 = { status: 'generated' }
 ```
 
+<br />
+
 #### 2. deepEqual을 적용한 useSelect 사용
 - 상태를 기반으로 새롭게 생성한 객체는 원시 상태값과 비교할 수 없어 무조건 리렌더링을 통해 일치시킴
 - 이를 막기 위해서는 새로 생성한 객체는 equalityFn 으로 수동 비교 로직을 설정해야함
@@ -39,7 +41,6 @@ const { counterCnt } = useSelector((state) => state.counterStore)
 // 리렌더링 발생
 const { counterCnt } = useSelector((state) => ({ counterCnt: state.counterStore.counterCnt }))
 ```
-
 
 - equalityFn으로 주로 활용되는 redux의 `shallowEqual`은 기본적으로 object에서 1 depth 요소 비교
     - 이중 object, array 값을 전부 비교하지 않음
@@ -56,6 +57,8 @@ const { counterCnt } = useSelector(
 
 
 - [shallowEqual, deepEqual 리렌더링 비교 예제](https://codesandbox.io/s/charming-boyd-jxkdp9?file=/src/container/Counter.js)
+
+<br />
 
 #### 3. useSelector 구독 로직에 대한 리렌더링 범위 최소화
 - 기본적으로 `useSelect` 를 통해 상태를 구독하는 로직은 리렌더링이 발생할 수 있음을 인지
