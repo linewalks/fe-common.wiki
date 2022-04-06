@@ -13,7 +13,7 @@ Proposed
 #### 👉 &nbsp; useSelector 리렌더링 원인
 - 상태 변경 시 해당 상태를 가지고 있는 스토어를 구독하는 부분에 대해서는 리렌더링 발생
 <details>
-    <summary> <a href="https://github.com/reduxjs/react-redux/blob/607f1ba30417b631a4df18665dfede416c7208cf/src/hooks/useSelector.js#L69">useSelector 전체 코드</a></summary>
+    <summary> <a href="https://github.com/reduxjs/react-redux/blob/607f1ba30417b631a4df18665dfede416c7208cf/src/hooks/useSelector.js#L69">useSelector 코드</a></summary>
 
 
 ```typescript
