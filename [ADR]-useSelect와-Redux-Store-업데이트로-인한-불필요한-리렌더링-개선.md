@@ -111,21 +111,43 @@ export const useSelector = createSelectorHook()
 
 
 ### Decision
-#### 1. store 분리
-- 하나의 상태값이 변경되는 것이 다른 상태값을 구독하는 부분에 영향을 미치지 않도록 하기 위해 분리
+#### 1. custom hooks 재사용에 대한 상태 오염 방지
+- 한 커스텀 훅에서 담당하는 로직이 많아지고 구독하는 상태가 많아지면서 리렌더링이 발생되는 요인이 늘어남
+- 또한 해당 커스텀 훅을 재사용하면서 사용함에 있어서 재사용되는 로직 이외의 로직에서 구독하는 상태값으로 인해 불필요한 리렌더링이 발생할 수 있음
+- 재사용하기 위한 부분은 따로 추출하여 다른 로직으로 인한 구독 상태를 통해 잘못된 리렌더링이 발생하는 상황을 방지
 
 ```javascript
 // before
-const state = {
-    name: 'test',
-    status: 'generated', // name을 구독하는 부분이 status가 업데이트 될 때 리렌더링됨
+
+const useSideSection = () => {
+   const { a, b, c } = useSelector((state) => state.sideSection)
+   
+   const handleCheck = () => { // a, b 와 관련된 계산 }
+   const handleC = () => { // c 와 관련된 상태 조작 }  // !! c로 인해 useSideSection 내 handleCheck만 사용하려는 부분에서 리렌더링 발생 !!
+
+   return {
+       handleCheck,
+       handleC
+   }
 }
 ```
 
 ```javascript
 // after
-const state1 = { name: 'test' }
-const state2 = { status: 'generated' }
+
+// (a, b) 트리거 로직과 c를 분리 
+const useCheck = () => {
+    const { a, b } = useSelector((state) => state.sideSection)
+    const handleCheck = () => { // a, b 와 관련된 계산 }
+
+    return { handleCheck }
+}
+const useSideSection = () => {
+    const { c } = useSelector((state) => state.sideSection)
+    const handleC = () => { // c 와 관련된 상태 조작 }
+
+    return { handleC }
+}
 ```
 
 <br />
