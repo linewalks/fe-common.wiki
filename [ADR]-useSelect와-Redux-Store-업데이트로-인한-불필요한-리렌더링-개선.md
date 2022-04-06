@@ -11,7 +11,7 @@ Proposed
 - 인지하지 못한 리렌더링은 여러 사이드 이펙트를 발생시켜 웹 페이지의 안정성을 떨어뜨리고, 렌더링이 최적화되지 못한다는 문제가 있음
 
 #### 👉 &nbsp; useSelector 리렌더링 원인
-- 상태 변경 시 해당 상태를 가지고 있는 스토어를 구독하는 부분에 대해서는 리렌더링 발생
+- 상태 변경 시 관련 스토어를 구독하는 부분에 대해서는 리렌더링 발생
 <details>
     <summary> <a href="https://github.com/reduxjs/react-redux/blob/607f1ba30417b631a4df18665dfede416c7208cf/src/hooks/useSelector.js#L69">useSelector 코드</a></summary>
 
