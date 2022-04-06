@@ -53,8 +53,8 @@ function useSelectorWithStoreAndSubscription(
   }
 
   useIsomorphicLayoutEffect(() => {
-    latestSelector.current = selector // 구독이 일어난 선택자 저장
-    latestSelectedState.current = selectedState  
+    latestSelector.current = selector
+    latestSelectedState.current = selectedState  // 구독했던 상태값 저장
     latestSubscriptionCallbackError.current = undefined
   })
 
