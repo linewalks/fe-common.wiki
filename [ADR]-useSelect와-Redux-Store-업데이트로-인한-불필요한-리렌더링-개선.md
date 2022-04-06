@@ -135,7 +135,7 @@ const useSideSection = () => {
 ```javascript
 // after
 
-// (a, b) 트리거 로직과 c를 분리 
+// (a, b) 계산 로직과 c를 분리 
 const useCheck = () => {
     const { a, b } = useSelector((state) => state.sideSection)
     const handleCheck = () => { // a, b 와 관련된 계산 }
