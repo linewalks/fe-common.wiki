@@ -40,7 +40,7 @@ function useSelectorWithStoreAndSubscription(
       selector !== latestSelector.current ||
       latestSubscriptionCallbackError.current
     ) {
-      selectedState = selector(store.getState())
+      selectedState = selector(store.getState()) // 스토어의 상태값 fetch
     } else {
       selectedState = latestSelectedState.current
     }
@@ -53,8 +53,8 @@ function useSelectorWithStoreAndSubscription(
   }
 
   useIsomorphicLayoutEffect(() => {
-    latestSelector.current = selector
-    latestSelectedState.current = selectedState
+    latestSelector.current = selector // 구독이 일어난 선택자 저장
+    latestSelectedState.current = selectedState  
     latestSubscriptionCallbackError.current = undefined
   })
 
@@ -63,7 +63,7 @@ function useSelectorWithStoreAndSubscription(
       try {
         const newSelectedState = latestSelector.current(store.getState())
 
-        if (equalityFn(newSelectedState, latestSelectedState.current)) { // 동등 비교
+        if (equalityFn(newSelectedState, latestSelectedState.current)) { // 동등 비교 (equalityFn 사용)
           return
         }
         latestSelectedState.current = newSelectedState
@@ -74,7 +74,7 @@ function useSelectorWithStoreAndSubscription(
       forceRender({})
     }
 
-    subscription.onStateChange = checkForUpdates
+    subscription.onStateChange = checkForUpdates // 상태 변경 시 리렌더링 체크 트리거
     subscription.trySubscribe()
 
     checkForUpdates()
