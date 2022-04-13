@@ -31,8 +31,8 @@
 ```js
 const ListFooter = () => {
   const { page, searchTerm, ... } = useSelector(state => ({
-      page: state.list.page
-      searchTerm: state.list.searchTerm
+      page: state.list.page,
+      searchTerm: state.list.searchTerm,
       // ...
     }),
     shallowEqual
