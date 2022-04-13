@@ -121,7 +121,7 @@ const ListContainer = () => {
 - 제일 먼저 화두가 되었던 케이스로 custom hook 안의 특정 state의 변화로 인해서 리렌더되는 상황
 - useList에서 etc라는 state가 필요하지만, ListContainer에서 필요하지 않았기에 처음에 리렌더 상황을 감지 못했었던 케이스
 
-## Case 3 : useCallback 메서드 재할당으로 인한 re-render
+## ⭐️ Case 3 : useCallback 메서드 재할당으로 인한 re-render (CLUE 문제점)
 
 - inputTerm이 바뀐 상황에 list나 page state 같은 경우는 react.memo가 알아서 props가 동일함을 인지하고 memoization 하기에 비효율적인 re-render를 방지해준다.
 - 하지만 handlePagination이나 handleGetButton는 useCallback으로 감쌌었을지 언정, dependency의 변화로 인해 새롭게 할당되기에 새로운 props로 인지하여 react.memo가 잡지 못하고 re-render가 발생한다.
@@ -233,7 +233,8 @@ const ListFooter = () => {
 ## 2. useStore의 활용
 
 - 지금까지 위에서 언급한 문제를 해결할 수 있는 방법 중 하나가 useStore의 활용이다.
-- custom hook에서는 필요하지만 component는 불필요한 state를 그 어디에도 담지 못할 때,  useStore를 활용해서 해결할 수 있다.
+- custom hook에서는 필요하지만 **component는 불필요한 state**를 그 어디에도 담지 못할 때, useStore를 활용해서 해결할 수 있다. 
+    - 해당 state를 custom hook or component 어디에든 존잰하면 re-render가 발생한다.
 - [codeSandBox 예제](https://codesandbox.io/s/quirky-pine-spzgyk?file=/src/index.js](https://codesandbox.io/s/quirky-pine-spzgyk?file=/src/index.js)
 
 ### A. custom hook 안에서 useStore의 활용
