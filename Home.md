@@ -20,6 +20,8 @@
 
 ## ADRs
 * 최신이 위로
+- [[Accepted] 비효율적인 component re render 현상 개선](https://github.com/linewalks/fe-common/wiki/%5BAccepted%5D-%EB%B9%84%ED%9A%A8%EC%9C%A8%EC%A0%81%EC%9D%B8-component-re-render-%ED%98%84%EC%83%81-%EA%B0%9C%EC%84%A0)
+
 - [[Proposed] useSelect와 Redux Store 업데이트로 인한 불필요한 리렌더링 개선](https://github.com/linewalks/fe-common/wiki/%5BADR%5D-useSelect%EC%99%80-Redux-Store-%EC%97%85%EB%8D%B0%EC%9D%B4%ED%8A%B8%EB%A1%9C-%EC%9D%B8%ED%95%9C-%EB%B6%88%ED%95%84%EC%9A%94%ED%95%9C-%EB%A6%AC%EB%A0%8C%EB%8D%94%EB%A7%81-%EA%B0%9C%EC%84%A0)
   - redux 스토어 구독으로 인한 리렌더링 문제 개선 논의
 
