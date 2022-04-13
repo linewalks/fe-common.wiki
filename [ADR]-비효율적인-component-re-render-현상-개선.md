@@ -290,7 +290,9 @@ const ListFooter = () => {
 ## 3. state management를 적극 활용하자.
 
 - **가장 중요한 이야기일 수도 있다. useStore는 어디까지나 위의 케이스처럼 특별한 경우에만 쓰는 것을 추천하며, 기본적으로 useSelector나 useState 등을 적극 활용할 수 있으면 한다.**
-- 예시는 위와 다르게 ListFooter에서 searchTerm state가 필요한 상황
+- 또한, api 비즈니스 로직을 제외하면 위와 같은 경우는 component 및 custom hook을 역할별로 잘 쪼게었다면 자주 보여지는 경우는 아니다.
+- api 비즈니스 로직은 redux의 경우는 thunk, saga 등을 통해서 분리하여 관리하면 custom hook과 component가 보다 깔끔해질 수 있다. (optional)
+- 이하 예시는 위의 케이스와 다른 ListFooter에서 searchTerm state가 필요한 상황
 
 ```jsx
 const ListFooter = () => {
