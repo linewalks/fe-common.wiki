@@ -126,7 +126,7 @@ const ListContainer = () => {
 - inputTerm이 바뀐 상황에 list나 page state 같은 경우는 react.memo가 알아서 props가 동일함을 인지하고 memoization 하기에 비효율적인 re-render를 방지해준다.
 - 하지만 handlePagination이나 handleGetButton는 useCallback으로 감쌌었을지 언정, dependency의 변화로 인해 새롭게 할당되기에 새로운 props로 인지하여 react.memo가 잡지 못하고 re-render가 발생한다.
 
-## Case 4 : component 및 custom hook을 역할별로 작게 나누어도, 같은 re-render 현상 발생
+## ⭐️ Case 4 : component 및 custom hook을 역할별로 작게 나누어도, 같은 re-render 현상 발생
 
 - 이하와 같이 component를 독립적으로 구성해도 page state가 변화 시에만 re-render가 되는 것이 아니라, usePagenation hook 안의 각 state들이 변화 시에도 re-render된다.
 
@@ -182,7 +182,7 @@ const ListFooter = () => {
 }
 ```
 
-## Case 5 : custom hook 대신 caller(component)가 불필요한 parameter(state)를 가진 경우
+## ⭐️ Case 5 : custom hook 대신 caller(component)가 불필요한 parameter(state)를 가진 경우
 
 - custom hook의 state를 제거하기 위해 caller(component)로부터 parameter를 받으려해도, 결국 해당 caller는 필요 없는 parameter 관련 state를 들고 있어야 한다.
 - 이는 해당 state가 변화할 때, 불필요한 렌더를 유발시킨다.
