@@ -39,16 +39,16 @@ Proposed
 
 ```jsx
 const useList = () => {
-	const { list, page, searchTerm, orderDesc, inputTerm } = useSelector(
-	    state => ({
-	      list: state.list.list,
-	      page: state.list.page,
-	      searchTerm: state.list.searchTerm,
-	      orderDesc: state.list.orderDesc,
-	      inputTerm: state.list.inputTerm
-	    }),
-			shallowEqual
-	  )
+  const { list, page, searchTerm, orderDesc, inputTerm } = useSelector(
+    state => ({
+      list: state.list.list,
+      page: state.list.page,
+      searchTerm: state.list.searchTerm,
+      orderDesc: state.list.orderDesc,
+      inputTerm: state.list.inputTerm
+    }),
+    shallowEqual
+  )
 	
 	const { etc } = useSelector(state => ({ etc: state.etc }),
 		shallowEqual
