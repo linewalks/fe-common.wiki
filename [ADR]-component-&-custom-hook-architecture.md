@@ -17,7 +17,7 @@
 
 ### Decision
 - **추가사항** [[ADR] 비효율적인 component re render 현상 개선](https://github.com/linewalks/fe-common/wiki/%5B%08ADR%5D-%EB%B9%84%ED%9A%A8%EC%9C%A8%EC%A0%81%EC%9D%B8-component-re-render-%ED%98%84%EC%83%81-%EA%B0%9C%EC%84%A0)을 바탕으로 반영 필요
-- 역할(logic&presenter)이 아닌, 독립적인 기능 단위로 component를 구분 (각 component의 역할을 굳이 나눌 필요가 없음)
+- 역할(logic&presenter)이 아닌, 독립적인 기능 단위로 component를 구분
   - react는 UI library 그 이상 그 이하도 아니며, component 자체는 state를 감지하고 그려주는 역할로 활용
 - 특정 로직이나 메서드는 custom hook 활용하여 관리
   - 여기서 hook이라는 표현이 애매해질 수 있는데, 하나의 hook이라기 보다는 여러 메서드가 결합된 객체이나 함수로 보는 것이 더 옳지 않을까 싶음.
