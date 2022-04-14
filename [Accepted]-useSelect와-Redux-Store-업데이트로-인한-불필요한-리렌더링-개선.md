@@ -227,6 +227,12 @@ const FeatureSideSection = () => {
 
 - [useSelector 로직 분리 예제](https://codesandbox.io/s/useselector-rojig-bunri-hkyldc)
 ### Consequence
+- 위에 제안된 방식으로 구조개선
+    - 커스텀 훅의 과도한 로직 분리
+    - 컨테이너 내 커스텀 훅 사용제한을 통한 리렌더링 scope 제한
+- 추가적으로 useStore를 사용하여 최적화하는 기법 활용
+    - [관련 ADR 참고](https://github.com/linewalks/fe-common/wiki/%5B%08ADR%5D-%EB%B9%84%ED%9A%A8%EC%9C%A8%EC%A0%81%EC%9D%B8-component-re-render-%ED%98%84%EC%83%81-%EA%B0%9C%EC%84%A0)
+
 
 ### Reference
 - [How useSelector can trigger an update only when we want it to](https://medium.com/async/how-useselector-can-trigger-an-update-only-when-we-want-it-to-a8d92306f559)
