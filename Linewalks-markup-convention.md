@@ -4,6 +4,8 @@
 
 - id / class 네이밍 규칙
     - 단어의 나열은 snake_case 로 작성한다 // ex. criteria_list
+- role 네이밍 규칙
+    - 단어의 나열은 kebab-case 로 작성한다 // ex. item-button
 
 - semantic tag 지향
   - header: 헤더를 의미
