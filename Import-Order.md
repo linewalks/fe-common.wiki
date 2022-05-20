@@ -38,7 +38,7 @@ import A, { B, C } from '@aaa/bbb/ccc'
 
 ```js
 // react
-import React, { useState, useEffect } from 'react'
+import React, { useEffect, useState } from 'react'
 // 외부
 import _ from 'lodash'
 import aaa from 'aaa'
