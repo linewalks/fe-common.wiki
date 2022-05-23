@@ -21,7 +21,8 @@ import A, { B, C } from '@aaa/bbb/ccc'
 
 ### 외부
 
-- default 이름 기준 오름차순(특수문자 > 알파벳)
+- default 이름 기준 오름차순 (특수문자 > 알파벳)
+- destructuring 내부 기준 오름차순 (특수문자 > 알파벳)
 - destructuring으로만 이루어진 경우, 뒤로
   - module 이름 기준 오름차순
 
