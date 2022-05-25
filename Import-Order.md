@@ -33,9 +33,9 @@ import A, { B, C } from '@aaa/bbb/ccc'
 - 그 이후는 feature 이름 기준 오름차순
 - 같은 feature 내 directory 정렬 순서
   - modules
+  - helpers
   - containers
   - components
-  - helpers
 - directory내 import는 알파벳순
 
 ```js
