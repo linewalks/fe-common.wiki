@@ -18,8 +18,8 @@ import A, { B, C } from '@aaa/bbb/ccc'
 - 이하 기준으로 1줄 개행
   - 외부
   - common
-  - featureA(common, constants, module, helpers)
-  - featureA(containers, components)
+  - featureA(constants, helpers, hooks, modules)
+  - featureA(common, containers, components)
   - featureB...
 
 ### react
@@ -36,7 +36,8 @@ import A, { B, C } from '@aaa/bbb/ccc'
 - 최상위 `@app, @common`
 - 그 이후는 feature 이름 기준 오름차순
 - 같은 feature 내 directory 정렬 순서
-  - common, constants, modules, helpers
+  - constants, helpers, hooks, modules
+  - common(components)
   - containers
   - components
   - 같은 기준에서는 from path 알파벳 순서
@@ -62,14 +63,14 @@ import HOSTNAME from '@app/config'
 import { callWithToken } from '@common/helpers/utils/common'
 
 // feature A
-// common(components) - constants - modules - helpers 순서
-import Button from '@featureA/common/Button'
+// constants - helpers - hooks - modules 순서
 import { a, b } from '@featureA/constants/options'
 import rootReducer from '@featureA/modules/store'
 import { initListResult } from '@featureA/modules/store/cohort_list/listResult'
 import { someHelper } from '@featureA/helpers/some'
 
-// containers & components
+// common(components) - containers - components 순서
+import Button from '@featureA/common/Button'
 import CohortListContainer from '@featureA/container/cohort_list/CohortListContainer'
 import ResultChartTooltipContent from '@featureA/components/analysis/adverse_event/ResultChartTooltipContent'
 import { Button } from '@featureA/components/analysis/adverse_event/ResultChartTooltipContent'
