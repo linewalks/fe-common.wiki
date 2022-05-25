@@ -64,4 +64,5 @@ import { someHelper } from '@featureA/helpers/some'
 
 import CohortListContainer from '@featureA/container/cohort_list/CohortListContainer'
 import ResultChartTooltipContent from '@featureA/components/analysis/adverse_event/ResultChartTooltipContent'
+import { Button } from '@featureA/components/analysis/adverse_event/ResultChartTooltipContent'
 ```
