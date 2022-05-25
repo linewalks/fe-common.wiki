@@ -46,7 +46,6 @@ import aaa from 'aaa'
 import bbb from 'bbb'
 import eee, { ggg, yyy } from 'eg'
 import xxx from 'xxx'
-
 import { ttt } from 'abc/def'
 import { ABC, DEF } from 'fff'
 import { Button, EmptyPlaceHolder, Modal } from 'MDwalks-UI'
