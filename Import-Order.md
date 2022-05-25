@@ -58,10 +58,11 @@ import HOSTNAME from '@app/config'
 import { callWithToken } from '@common/helpers/utils/common'
 
 // feature
-// modules, containers, components, helpers
+// modules, helpers, containers & components
 import rootReducer from '@featureA/modules/store'
 import { initListResult } from '@featureA/modules/store/cohort_list/listResult'
+import { someHelper } from '@featureA/helpers/some'
+
 import CohortListContainer from '@featureA/container/cohort_list/CohortListContainer'
 import ResultChartTooltipContent from '@featureA/components/analysis/adverse_event/ResultChartTooltipContent'
-import { someHelper } from '@featureA/helpers/some'
 ```
