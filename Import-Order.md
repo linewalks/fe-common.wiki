@@ -15,6 +15,7 @@ import A, { B, C } from '@aaa/bbb/ccc'
 
 ## 기본 순서
  - `react → 외부 → 내부` 3가지 파트 순으로 나눔
+ - 외부, common, feature common(module, helper), component 간 개행 1줄
 
 ### react
 - 항상 처음에 옴
@@ -57,11 +58,12 @@ import HOSTNAME from '@app/config'
 import { callWithToken } from '@common/helpers/utils/common'
 
 // feature
-// modules, helpers, containers & components
+// common, modules, helpers
 import rootReducer from '@featureA/modules/store'
 import { initListResult } from '@featureA/modules/store/cohort_list/listResult'
 import { someHelper } from '@featureA/helpers/some'
 
+// containers & components
 import CohortListContainer from '@featureA/container/cohort_list/CohortListContainer'
 import ResultChartTooltipContent from '@featureA/components/analysis/adverse_event/ResultChartTooltipContent'
 import { Button } from '@featureA/components/analysis/adverse_event/ResultChartTooltipContent'
