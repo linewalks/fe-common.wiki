@@ -1,8 +1,8 @@
 ## Project Directory Structure 프로젝트 폴더 구조
 ### CLUE를 제외한 프로젝트
 * 기능별로 상위 폴더를 분리하고 다음을 포함한다.
-  * `constants` : 상수
   * `components`: 디자인 요소 위주, state를 지양
+  * `constants` : 상수
   * `containers`: 로직 수행, 디자인 요소 제외
   * `helpers`: 함수
   * `modules`: redux
@@ -37,8 +37,8 @@ __mocks__ - 페이지 대한 테스트에 필요한 mock data
 
 ### CLUE 신규 구조
 * 기능별로 상위 폴더를 분리하고 다음을 포함한다.
-  * `constants`: 상수
   * `components`: 각 기능별 독립적인 단위로 component 구성
+  * `constants`: 상수
   * `hooks`: state 관리, 로직 수행 등 (optional)
   * `helpers`: 함수
   * `modules`: redux
