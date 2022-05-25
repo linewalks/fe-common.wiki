@@ -65,9 +65,10 @@ import { callWithToken } from '@common/helpers/utils/common'
 // feature A
 // constants - helpers - hooks - modules 순서
 import { a, b } from '@featureA/constants/options'
+import { someHelper } from '@featureA/helpers/some'
+import { useSome } from '@featureA/hooks/some'
 import rootReducer from '@featureA/modules/store'
 import { initListResult } from '@featureA/modules/store/cohort_list/listResult'
-import { someHelper } from '@featureA/helpers/some'
 
 // common(components) - containers - components 순서
 import Button from '@featureA/common/Button'
