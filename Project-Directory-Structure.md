@@ -1,6 +1,7 @@
 ## Project Directory Structure 프로젝트 폴더 구조
 ### CLUE를 제외한 프로젝트
 * 기능별로 상위 폴더를 분리하고 다음을 포함한다.
+  * `common`: 공통 컴포넌트
   * `components`: 디자인 요소 위주, state를 지양
   * `constants` : 상수
   * `containers`: 로직 수행, 디자인 요소 제외
@@ -22,6 +23,7 @@ common - 공통으로 사용할 수 있는 요소
   ㄴhelpers
   ㄴmodules
 {feature} - 기능별
+  ㄴcommon
   ㄴcomponents
     ㄴ__tests__
     ㄴ__mocks__
