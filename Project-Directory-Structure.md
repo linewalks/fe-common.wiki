@@ -5,28 +5,28 @@
   * `components`: 디자인 요소 위주, state를 지양
   * `constants` : 상수
   * `containers`: 로직 수행, 디자인 요소 제외
-  * `helpers`: 함수
+  * `helpers`: 유틸 함수
   * `modules`: redux
 * 여러 기능에서 공통으로 사용 될 수 있는 컴포넌트는 `common` 폴더에 포함시킨다.
-* 유닛 테스트 용도의 폴더는 각 폴더마다 존재한다.
+* 유닛 테스트 용도의 폴더는 각 Feature의 최상단에 존재한다.
   * `__test__`: 테스트 코드
   * `__mocks__`: 테스트 중 필요한 mock data 정의
 
 
 ```
 common - 공통으로 사용할 수 있는 요소
+  ㄴ__tests__
+  ㄴ__mocks__
   ㄴcomponents
-    ㄴ__tests__
-    ㄴ__mocks__
   ㄴconstants
   ㄴcontainers
   ㄴhelpers
   ㄴmodules
 {feature} - 기능별
+  ㄴ__tests__
+  ㄴ__mocks__
   ㄴcommon
   ㄴcomponents
-    ㄴ__tests__
-    ㄴ__mocks__
   ㄴconstants
   ㄴcontainers
   ㄴhelpers
