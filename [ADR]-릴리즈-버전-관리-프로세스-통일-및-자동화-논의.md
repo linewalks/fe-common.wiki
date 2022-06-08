@@ -51,7 +51,7 @@ first release
 > yarn release --first-release
 
 custom version
-> yarn release --release-as <custom_version>
+> yarn release -- --release-as <custom_version>
 
 minor, alpha, prerelease 버전 등은 standard-version 패키지 github 참고
 ```
