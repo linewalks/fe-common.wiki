@@ -57,7 +57,8 @@ minor, alpha, prerelease 버전 등은 standard-version 패키지 github 참고
 ```
 4. release commit 저장
     - `git push origin feat.{version}` e.g) git push origin feat.v0.0.5
-5. remote에 git tag 반영
+5. remote에 git tag 반영 
+    - :warning: 반드시 **main branch** 에서 진행할 것 (CHANGELOG.md 기준점 설정)
     - `git push --follow-tags origin {version}` e.g) git push --follow-tags origin v0.0.5
 6. 프로젝트 홈페이지에서 feat.{version} base branch main 으로 하여 PR 생성
     - 제목: {version} release
@@ -69,7 +70,7 @@ minor, alpha, prerelease 버전 등은 standard-version 패키지 github 참고
 #### commit 형식
 - 자동 CHANGELOG.md 구성을 위한 commit 형식
    - `<타입>[적용 범위(선택 사항)]: <설명>`  e.g) feat(admin): update admin permission
-   - `:` 위치 주의 ⚠(띄어쓰기 x)
+   - `:` 위치 주의 :warning:(띄어쓰기 x)
    - 위 예시에 대한 CHANGELOG.md 구성 e.g) **Features** admin: update admin permission(ac94023)
 
 #### `.versionrc` 구성
