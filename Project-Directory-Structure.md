@@ -2,7 +2,7 @@
 
 * 기능별로 상위 폴더를 분리하고 다음을 포함한다.
   * `common`: 공통 컴포넌트
-  * `components`: 디자인 요소 위주, state를 지양
+  * `components`: 디자인 요소 위주, state를 지양, 타입스크립트 Type(*.ts)
   * `constants` : 상수
   * `containers`: 로직 수행, 디자인 요소 제외
   * `helpers`: 유틸 함수
